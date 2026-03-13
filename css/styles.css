@@ -1,0 +1,110 @@
+body {
+    background-image: url(../images/sky.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+} 
+
+.cover {
+    position: relative;
+}
+
+.size {
+    height: 200px;
+}
+
+.plane {
+    animation: fly 5s linear infinite;
+}
+
+.superman {
+    transform: rotate(-30deg);
+    animation: fly2 9s ease-in-out infinite;
+    animation-direction: alternate;
+}
+
+.helicopter {
+    animation: fly3 7s linear infinite;
+    animation-direction: reverse;
+}
+
+.ballon {
+    animation: fly4 5s ease-in-out infinite;
+    animation-direction: alternate;
+}
+
+.jet {
+    animation: fly5 9s ease-in infinite;
+    animation-direction: reverse;
+}
+div {
+    position: absolute;
+}
+
+@keyframes fly{
+    0% {
+        top: 50px;
+        right: -200px;
+    }
+    50% {
+        top: 100px;
+        transform: rotate(-30deg);
+    }
+    100% {
+        right: 100%;
+    }
+}
+@keyframes fly2 {
+    0% {
+        top: 200px;
+        right: -200px;
+    }
+    50% {
+        top: 250px;
+        transform: rotate(30deg);
+    }
+    100% {
+        top: 200px;
+        right: 100%;
+    }
+}
+@keyframes fly3 {
+    0% {
+        top: 300px;
+        left: -200px;
+    }
+    50% {
+        top: 350px;
+        transform: rotate(-30deg);
+    }
+    100% {
+        top: 300px;
+        left: 100%;
+    }
+}
+@keyframes fly4 {
+    0% {
+        top: 400px;
+        left: -200px;
+    }
+    50% {
+        top: 450px;
+        transform: rotate(30deg);
+    }
+    100% {
+        top: 400px;
+        left: 100%;
+    }
+}
+@keyframes fly5 {
+    0% {
+        top: 500px;
+        right: -200px;
+    }
+    50% {
+        top: 550px;
+    }
+    100% {
+        top: 500px;
+        right: 100%;
+    }
+}
